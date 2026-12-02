@@ -1,0 +1,3 @@
+clone - copy repository
+commit - save changes
+push - upload commits
